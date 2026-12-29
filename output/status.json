@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 17:22:46",
+  "updated_at": "2026-12-30 05:10:02",
   "repo": "DDwei88/tvbox-ysc-config",
   "sources": [
     {
@@ -34,8 +34,9 @@
       "id": "xiaoma",
       "name": "小马",
       "ok": true,
-      "used_url": "https://szyyds.cn/tv/x.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "HTTPSConnectionPool(host='szyyds.cn', port=443): Max retries exceeded with url: /tv/x.json (Caused by NewConnectionError(\"HTTPSConnection(host='szyyds.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "cached": true
     },
     {
       "id": "ouge",
@@ -70,8 +71,9 @@
       "id": "tinghao",
       "name": "挺好分享多仓",
       "ok": true,
-      "used_url": "http://ztha.top/TVBox/GYCK.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "HTTPConnectionPool(host='ztha.top', port=80): Max retries exceeded with url: /TVBox/GYCK.json (Caused by ConnectTimeoutError(<HTTPConnection(host='ztha.top', port=80) at 0x7f4e1bb43a10>, 'Connection to ztha.top timed out. (connect timeout=15)'))",
+      "cached": true
     }
   ]
 }
